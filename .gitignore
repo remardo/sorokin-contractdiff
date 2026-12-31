@@ -3,3 +3,6 @@ dist/
 .env*
 !.env.example
 screenshots/
+
+!public/blog/
+!public/blog/**
